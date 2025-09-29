@@ -1,0 +1,12 @@
+# Include the Protobuf schema file
+include .proto/firstmile.proto
+
+# Include all JSON configuration files
+include firstmile_data/config/*.json
+
+# Include the compilation script (optional, but useful for source distribution)
+include scripts/compile_proto.sh
+
+# Include documentation and dependency files
+include README.md
+include requirements.txt

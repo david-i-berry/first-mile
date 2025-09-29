@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "firstmile"
+version = "0.0.1"
+description = "Python module containing combiled protobuf file for tt-1m poc."
+readme = "README.md"
+authors = [
+  { name = "David. I. Berry", email = "dberry@wmo.int" }
+]
+license = { file = "LICENSE" }
+requires-python = ">=3.8"
+dependencies = [
+  "protobuf>=3.19"
+]
+
+[project.urls]
+Homepage = "https://github.com/david-i-berry/first-mile" # Replace with your project's URL
+"Bug Tracker" = "https://github.com/david-i-berry/first-mile/issues" # Replace with your project's bug tracker
+
+[tool.setuptools]
+packages = [
+    "firstmile",
+    "firstmile._generated"
+]
+# This tells setuptools to look for packages starting from the current directory.
+# If your 'firstmile_data' package was in a 'src' directory, it would be: package-dir = {"" = "src"}
+package-dir = {"" = "."}
+include-package-data = true # This tells setuptools to use MANIFEST.in for non-code files
